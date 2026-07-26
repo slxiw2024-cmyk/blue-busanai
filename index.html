@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blue Busan AI | 부산 바다를 더 푸르게</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav"><a class="brand" href="#top"><span>◒</span> BLUE BUSAN <i>AI</i></a><nav><a href="#report">쓰레기 신고</a><a href="#safety">안전 지도</a><a href="#join">함께하기</a></nav><button class="nav-button">로그인</button></header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy"><p class="eyebrow">SMART OCEAN MANAGEMENT</p><h1>부산의 바다를<br /><em>더 푸르게, 더 안전하게.</em></h1><p class="lead">AI와 실시간 데이터로 만드는 새로운 바다 생활.<br />오늘의 부산 바다를 쉽고 똑똑하게 만나보세요.</p><div class="actions"><a class="button primary" href="#report">AI로 쓰레기 신고하기 <b>→</b></a><a class="button ghost" href="#safety">안전 지도 보기</a></div></div>
+        <div class="hero-art"><div class="sun"></div><div class="island i1"></div><div class="island i2"></div><div class="wave w1"></div><div class="wave w2"></div><div class="wave w3"></div><div class="boat">⛵</div><div class="hero-card"><span class="pulse"></span><div><small>현재 부산 앞바다</small><strong>맑음 · 안전해요</strong></div><b>23°</b></div></div>
+      </section>
+
+      <section class="metrics"><div><strong>1,248</strong><span>이번 달 수거 신고</span></div><div><strong>86%</strong><span>AI 분류 정확도</span></div><div><strong>3,620</strong><span>함께한 블루 시민</span></div></section>
+
+      <section class="features" id="report"><div class="section-head"><p class="eyebrow">ONE PHOTO, BIG CHANGE</p><h2>사진 한 장으로<br />깨끗한 해변을 만들어요.</h2></div><div class="feature-grid"><article class="upload-card"><div class="camera">⌁<span>+</span></div><h3>쓰레기 사진을 올려보세요</h3><p>AI가 종류를 분석하고 가장 알맞은<br />재활용 방법을 알려드려요.</p><label class="upload-button" for="photo">사진 선택하기<input id="photo" type="file" accept="image/*" /></label><p class="file-name" id="file-name">JPG, PNG 파일을 지원해요</p></article><article class="process-card"><span class="step">01</span><h3>AI가 즉시 분석</h3><p>페트병, 비닐, 스티로폼 등<br />쓰레기 종류를 찾아요.</p><div class="mini-tags"><span>페트병</span><span>92% 일치</span></div><span class="step">02</span><h3>위치를 자동 신고</h3><p>현재 위치와 사진이 함께 전송되어<br />빠른 수거를 도와요.</p></article></div></section>
+
+      <section class="safety" id="safety"><div class="section-head light"><p class="eyebrow">LIVE OCEAN SAFETY MAP</p><h2>떠나기 전,<br />바다 상태부터 확인하세요.</h2><p>파도부터 해파리, 적조, 수온까지<br />실시간으로 한눈에 볼 수 있어요.</p><a class="button white" href="#map">실시간 안전 지도 열기 <b>→</b></a></div><div class="map" id="map"><div class="map-title">BUSAN COAST <small>LIVE</small></div><div class="land l1"></div><div class="land l2"></div><div class="route"></div><button class="pin p1" data-place="해운대" data-status="안전">● <span>해운대</span></button><button class="pin p2" data-place="광안리" data-status="주의">● <span>광안리</span></button><button class="pin p3" data-place="송정" data-status="안전">● <span>송정</span></button><div class="map-info" id="map-info"><b>해운대 해수욕장</b><span>● 안전 · 파고 0.4m · 수온 23°C</span></div></div></section>
+
+      <section class="join" id="join"><div><p class="eyebrow">BLUE TOGETHER</p><h2>혼자가 아닌,<br /><em>우리의 바다.</em></h2></div><p>가까운 해변 정화 활동을 찾아보고<br />블루 시민들과 함께 참여해 보세요.</p><a class="button primary" href="#join" id="join-button">봉사활동 찾아보기 <b>→</b></a></section>
+    </main>
+    <footer><a class="brand" href="#top"><span>◒</span> BLUE BUSAN <i>AI</i></a><p>부산의 파란 내일을 위한 작은 행동</p><span>© 2026 BLUE BUSAN AI</span></footer><div class="toast" id="toast"></div><script src="script.js"></script>
+  </body>
+</html>
